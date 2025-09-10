@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pavelsukhachev.github.io/codex-command-atlas/sitemap.xml
+

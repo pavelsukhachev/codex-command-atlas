@@ -22,9 +22,13 @@ A minimalist, high‑contrast, searchable handbook of OpenAI Codex CLI commands,
 - GitHub Pages workflow included (see `docs/DEPLOY.md`).
 - Vite `base` is controlled via `VITE_BASE` env (set by workflow).
 
+Live site: https://pavelsukhachev.github.io/codex-command-atlas/
+
 ## Configuration
 - No runtime secrets. Optional `VITE_BASE` only. See `docs/CONFIG.md`.
 
 ## Credits
 - Designed and developed by [Pavel Sukhachev](https://github.com/pavelsukhachev).
 
+## License
+MIT © Pavel Sukhachev
